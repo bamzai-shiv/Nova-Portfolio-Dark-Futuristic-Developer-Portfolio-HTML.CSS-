@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Nova Dev</title>
+  <meta name="description" content="Learn more about Alex Nova — Full Stack Developer & AI Engineer." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div id="scroll-progress"></div>
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="nav-logo">NOVA</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="menu-overlay"></div>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html" class="active">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-content">
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <span class="section-tag reveal">Who I Am</span>
+    <h1 class="reveal" data-delay="100">About Me</h1>
+    <p class="reveal" data-delay="200">Developer by trade, designer by heart, tinkerer by nature.</p>
+  </div>
+
+  <!-- ABOUT INTRO -->
+  <section style="padding:80px 5%">
+    <div class="about-intro">
+      <div class="about-avatar reveal-left">
+        <div class="about-avatar-img">🧑‍💻</div>
+        <div class="about-badge">📍 San Francisco, CA</div>
+      </div>
+
+      <div class="about-text reveal-right">
+        <span class="section-tag">Bio</span>
+        <h2>Turning Complex Ideas Into Elegant Digital Solutions</h2>
+        <p>
+          Hey, I'm Alex — a Full Stack Developer and AI Engineer with 5+ years crafting digital
+          products that marry cutting-edge technology with beautiful user experiences. I thrive at the
+          intersection of engineering precision and creative vision.
+        </p>
+        <p>
+          My journey began writing HTML in a dimly lit bedroom at age 14. Today I architect
+          enterprise AI systems, lead cross-functional teams, and contribute to open source projects
+          that thousands of developers rely on.
+        </p>
+        <p>
+          When I'm not pushing commits, I'm deep in research papers on transformer architectures,
+          mentoring aspiring developers, or exploring the California coastline on my motorcycle.
+        </p>
+
+        <div class="about-info-grid">
+          <div class="info-item">
+            <span class="info-label">Name</span>
+            <span class="info-value">Alex Nova</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Role</span>
+            <span class="info-value">Senior AI Engineer</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Location</span>
+            <span class="info-value">San Francisco, CA</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <span class="info-value">hello@nova.dev</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Experience</span>
+            <span class="info-value">5+ Years</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Status</span>
+            <span class="info-value" style="color:var(--neon-cyan)">✦ Open to Work</span>
+          </div>
+        </div>
+
+        <div style="margin-top:36px;display:flex;gap:14px;flex-wrap:wrap">
+          <a href="contact.html" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            Hire Me
+          </a>
+          <a href="#resume" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 15V3m0 12-4-4m4 4 4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/></svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILL BARS -->
+  <section>
+    <div class="section-header">
+      <span class="section-tag reveal">Proficiency</span>
+      <h2 class="section-title reveal" data-delay="100">Technical Skills</h2>
+      <div class="section-line reveal" data-delay="200"></div>
+    </div>
+
+    <div class="skill-bars-section">
+
+      <div class="skill-bar-item reveal" data-delay="0">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">JavaScript / TypeScript</span>
+          <span class="skill-bar-pct">96%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-blue" data-pct="96"></div>
+        </div>
+      </div>
+
+      <div class="skill-bar-item reveal" data-delay="80">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">React / Next.js</span>
+          <span class="skill-bar-pct">94%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-blue" data-pct="94"></div>
+        </div>
+      </div>
+
+      <div class="skill-bar-item reveal" data-delay="160">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">Python / AI/ML</span>
+          <span class="skill-bar-pct">90%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-purple" data-pct="90"></div>
+        </div>
+      </div>
+
+      <div class="skill-bar-item reveal" data-delay="240">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">Node.js / Express</span>
+          <span class="skill-bar-pct">88%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-blue" data-pct="88"></div>
+        </div>
+      </div>
+
+      <div class="skill-bar-item reveal" data-delay="320">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">AWS / Cloud Architecture</span>
+          <span class="skill-bar-pct">85%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-cyan" data-pct="85"></div>
+        </div>
+      </div>
+
+      <div class="skill-bar-item reveal" data-delay="400">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">UI/UX Design (Figma)</span>
+          <span class="skill-bar-pct">82%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-purple" data-pct="82"></div>
+        </div>
+      </div>
+
+      <div class="skill-bar-item reveal" data-delay="480">
+        <div class="skill-bar-header">
+          <span class="skill-bar-name">Go / Rust</span>
+          <span class="skill-bar-pct">70%</span>
+        </div>
+        <div class="skill-bar-track">
+          <div class="skill-bar-fill bar-cyan" data-pct="70"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section>
+    <div class="section-header">
+      <span class="section-tag reveal">Arsenal</span>
+      <h2 class="section-title reveal" data-delay="100">Technologies I Use</h2>
+      <div class="section-line reveal" data-delay="200"></div>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-item reveal" data-delay="0">
+        <span class="tech-icon">⚛️</span>
+        <span class="tech-name">React</span>
+      </div>
+      <div class="tech-item reveal" data-delay="40">
+        <span class="tech-icon">▲</span>
+        <span class="tech-name">Next.js</span>
+      </div>
+      <div class="tech-item reveal" data-delay="80">
+        <span class="tech-icon">🟦</span>
+        <span class="tech-name">TypeScript</span>
+      </div>
+      <div class="tech-item reveal" data-delay="120">
+        <span class="tech-icon">🐍</span>
+        <span class="tech-name">Python</span>
+      </div>
+      <div class="tech-item reveal" data-delay="160">
+        <span class="tech-icon">🟢</span>
+        <span class="tech-name">Node.js</span>
+      </div>
+      <div class="tech-item reveal" data-delay="200">
+        <span class="tech-icon">🐹</span>
+        <span class="tech-name">Go</span>
+      </div>
+      <div class="tech-item reveal" data-delay="240">
+        <span class="tech-icon">🔥</span>
+        <span class="tech-name">PyTorch</span>
+      </div>
+      <div class="tech-item reveal" data-delay="280">
+        <span class="tech-icon">🤗</span>
+        <span class="tech-name">HuggingFace</span>
+      </div>
+      <div class="tech-item reveal" data-delay="320">
+        <span class="tech-icon">🐘</span>
+        <span class="tech-name">PostgreSQL</span>
+      </div>
+      <div class="tech-item reveal" data-delay="360">
+        <span class="tech-icon">🔴</span>
+        <span class="tech-name">Redis</span>
+      </div>
+      <div class="tech-item reveal" data-delay="400">
+        <span class="tech-icon">☁️</span>
+        <span class="tech-name">AWS</span>
+      </div>
+      <div class="tech-item reveal" data-delay="440">
+        <span class="tech-icon">🐳</span>
+        <span class="tech-name">Docker</span>
+      </div>
+      <div class="tech-item reveal" data-delay="480">
+        <span class="tech-icon">☸️</span>
+        <span class="tech-name">Kubernetes</span>
+      </div>
+      <div class="tech-item reveal" data-delay="520">
+        <span class="tech-icon">🌐</span>
+        <span class="tech-name">GraphQL</span>
+      </div>
+      <div class="tech-item reveal" data-delay="560">
+        <span class="tech-icon">🎨</span>
+        <span class="tech-name">Figma</span>
+      </div>
+      <div class="tech-item reveal" data-delay="600">
+        <span class="tech-icon">🔷</span>
+        <span class="tech-name">Three.js</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE TIMELINE -->
+  <section id="resume">
+    <div class="section-header">
+      <span class="section-tag reveal">Resume</span>
+      <h2 class="section-title reveal" data-delay="100">Work Experience</h2>
+      <div class="section-line reveal" data-delay="200"></div>
+    </div>
+
+    <div class="experience-timeline">
+      <div class="exp-item reveal" data-delay="0">
+        <div class="exp-date">2023 — Present</div>
+        <div class="exp-title">Senior AI Engineer</div>
+        <div class="exp-company">Anthropic AI Labs · San Francisco, CA</div>
+        <div class="exp-desc">
+          Leading the design and deployment of production-grade LLM applications and RAG systems.
+          Architected a knowledge base platform serving 200+ internal engineers. Achieved 40% inference
+          cost reduction via model optimization and intelligent caching. Mentoring a team of 4 ML engineers.
+        </div>
+        <div class="skill-tags" style="margin-top:14px">
+          <span class="tag tag-cyan">LangChain</span>
+          <span class="tag tag-blue">PyTorch</span>
+          <span class="tag tag-purple">Python</span>
+          <span class="tag tag-blue">AWS</span>
+        </div>
+      </div>
+
+      <div class="exp-item reveal" data-delay="100">
+        <div class="exp-date">2021 — 2023</div>
+        <div class="exp-title">Full Stack Developer</div>
+        <div class="exp-company">TechFlow Inc. · Remote</div>
+        <div class="exp-desc">
+          Shipped 3 major product features to 500k+ users. Led migration from Rails monolith to
+          Node.js microservices, boosting deployment frequency by 300%. Established CI/CD pipelines and
+          engineering best practices. Managed team of 6 engineers.
+        </div>
+        <div class="skill-tags" style="margin-top:14px">
+          <span class="tag tag-blue">React</span>
+          <span class="tag tag-purple">Node.js</span>
+          <span class="tag tag-cyan">PostgreSQL</span>
+          <span class="tag tag-pink">Docker</span>
+        </div>
+      </div>
+
+      <div class="exp-item reveal" data-delay="200">
+        <div class="exp-date">2019 — 2021</div>
+        <div class="exp-title">Frontend Engineer</div>
+        <div class="exp-company">Pixel Studio · New York, NY</div>
+        <div class="exp-desc">
+          Built design system adopted by 12 products. Achieved 98+ Lighthouse performance scores.
+          Created internal animation library reducing design implementation time by 60%. Mentored 3
+          junior developers.
+        </div>
+        <div class="skill-tags" style="margin-top:14px">
+          <span class="tag tag-blue">React</span>
+          <span class="tag tag-purple">GSAP</span>
+          <span class="tag tag-cyan">CSS</span>
+          <span class="tag tag-pink">Storybook</span>
+        </div>
+      </div>
+
+      <div class="exp-item reveal" data-delay="300">
+        <div class="exp-date">2017 — 2019</div>
+        <div class="exp-title">Junior Web Developer</div>
+        <div class="exp-company">StartupHub · Austin, TX</div>
+        <div class="exp-desc">
+          Developed and maintained 8 client projects. Contributed to open source React component library
+          with 2k+ GitHub stars. First experience with backend development using Express and MongoDB.
+        </div>
+        <div class="skill-tags" style="margin-top:14px">
+          <span class="tag tag-blue">JavaScript</span>
+          <span class="tag tag-purple">React</span>
+          <span class="tag tag-cyan">MongoDB</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:50px">
+      <a href="#" class="btn btn-primary reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 15V3m0 12-4-4m4 4 4-4M2 17l.621 2.485A2 2 0 004.561 21h14.878a2 2 0 001.94-1.515L22 17"/></svg>
+        Download Full Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-glow"></div>
+    <span class="section-tag reveal">Let's Connect</span>
+    <h2 class="reveal" data-delay="100">Interested in Working Together?</h2>
+    <p class="reveal" data-delay="200">I'm always open to discussing product design work or partnership opportunities.</p>
+    <div class="cta-buttons reveal" data-delay="300">
+      <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      <a href="projects.html" class="btn btn-secondary">See My Projects</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">NOVA</div>
+        <p>Building the future at the intersection of beautiful design and intelligent engineering.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Frontend Dev</a></li>
+          <li><a href="#">AI Engineering</a></li>
+          <li><a href="#">UI/UX Design</a></li>
+          <li><a href="#">Consulting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://github.com" target="_blank">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+          <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+          <li><a href="contact.html">Email Me</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Alex Nova · Crafted with 💙 · All rights reserved</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

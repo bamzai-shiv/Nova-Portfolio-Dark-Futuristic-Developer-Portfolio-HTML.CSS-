@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Nova Dev</title>
+  <meta name="description" content="Explore Alex Nova's portfolio of AI, fullstack, and frontend projects." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div id="scroll-progress"></div>
+<canvas id="bg-canvas"></canvas>
+
+<nav>
+  <a href="index.html" class="nav-logo">NOVA</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="menu-overlay"></div>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html" class="active">Projects</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-content">
+
+  <div class="page-header">
+    <span class="section-tag reveal">Portfolio</span>
+    <h1 class="reveal" data-delay="100">My Projects</h1>
+    <p class="reveal" data-delay="200">A curated collection of work spanning AI, fullstack engineering, frontend craftsmanship, and design.</p>
+  </div>
+
+  <section>
+    <!-- Filter Bar -->
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="ai">AI / ML</button>
+      <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="design">Design</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+
+      <!-- 1 -->
+      <div class="project-card-full reveal" data-category="ai" data-delay="0">
+        <div class="p-thumb p-thumb-grad-1">
+          <div class="p-thumb-grid"></div>
+          <span>🧠</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">AI · Fullstack</span>
+            <span class="p-featured">★ Featured</span>
+          </div>
+          <h3>NeuralChat — LLM Platform</h3>
+          <p>Enterprise conversational AI platform with RAG pipeline, fine-tuning dashboard, streaming responses, and multi-tenant architecture. Serves 50k+ daily conversations with 99.9% uptime.</p>
+          <div class="skill-tags">
+            <span class="tag tag-blue">Next.js</span>
+            <span class="tag tag-cyan">OpenAI</span>
+            <span class="tag tag-purple">LangChain</span>
+            <span class="tag tag-pink">Redis</span>
+            <span class="tag tag-blue">PostgreSQL</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              Source
+            </a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              Live
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="project-card-full reveal" data-category="fullstack" data-delay="80">
+        <div class="p-thumb p-thumb-grad-2">
+          <div class="p-thumb-grid"></div>
+          <span>📊</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">Fullstack · SaaS</span>
+            <span class="p-featured">★ Featured</span>
+          </div>
+          <h3>DataVault Analytics</h3>
+          <p>Real-time analytics dashboard with ML-powered anomaly detection, custom charting library, and multi-tenant SaaS. Processes 10M+ events per day with sub-second query latency.</p>
+          <div class="skill-tags">
+            <span class="tag tag-purple">React</span>
+            <span class="tag tag-blue">Python</span>
+            <span class="tag tag-cyan">ClickHouse</span>
+            <span class="tag tag-pink">Kafka</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="project-card-full reveal" data-category="frontend" data-delay="160">
+        <div class="p-thumb p-thumb-grad-3">
+          <div class="p-thumb-grid"></div>
+          <span>🌐</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">Frontend · 3D / WebXR</span>
+          </div>
+          <h3>Metaverse Portfolio Hub</h3>
+          <p>Immersive 3D portfolio experience with spatial navigation, WebXR support, real-time collaboration rooms, and spatial audio. A glimpse into the future of the web.</p>
+          <div class="skill-tags">
+            <span class="tag tag-cyan">Three.js</span>
+            <span class="tag tag-blue">WebXR</span>
+            <span class="tag tag-purple">GLSL</span>
+            <span class="tag tag-pink">Socket.io</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="project-card-full reveal" data-category="ai" data-delay="240">
+        <div class="p-thumb p-thumb-grad-4">
+          <div class="p-thumb-grid"></div>
+          <span>👁️</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">AI · Computer Vision</span>
+          </div>
+          <h3>VisionAI Inspector</h3>
+          <p>Computer vision platform for industrial quality inspection. Fine-tuned YOLO v8 model achieving 99.2% defect detection accuracy in real-time at 60 FPS on edge devices.</p>
+          <div class="skill-tags">
+            <span class="tag tag-purple">PyTorch</span>
+            <span class="tag tag-cyan">YOLO</span>
+            <span class="tag tag-blue">FastAPI</span>
+            <span class="tag tag-pink">OpenCV</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="project-card-full reveal" data-category="fullstack" data-delay="320">
+        <div class="p-thumb p-thumb-grad-5">
+          <div class="p-thumb-grid"></div>
+          <span>🛒</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">Fullstack · E-Commerce</span>
+          </div>
+          <h3>ShopNova Commerce</h3>
+          <p>High-performance e-commerce platform with AI-powered recommendations, real-time inventory, Stripe payments, and headless CMS. Processes $500k+ monthly transactions.</p>
+          <div class="skill-tags">
+            <span class="tag tag-blue">Next.js</span>
+            <span class="tag tag-purple">GraphQL</span>
+            <span class="tag tag-cyan">Stripe</span>
+            <span class="tag tag-pink">Sanity CMS</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="project-card-full reveal" data-category="design" data-delay="400">
+        <div class="p-thumb p-thumb-grad-6">
+          <div class="p-thumb-grid"></div>
+          <span>🎨</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Figma</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">Design · System</span>
+          </div>
+          <h3>Stellar Design System</h3>
+          <p>Comprehensive design system with 200+ components, dark/light themes, accessibility compliance (WCAG 2.1 AA), Storybook docs, and Figma integration. Used by 5 product teams.</p>
+          <div class="skill-tags">
+            <span class="tag tag-blue">React</span>
+            <span class="tag tag-purple">Figma</span>
+            <span class="tag tag-cyan">Storybook</span>
+            <span class="tag tag-pink">WCAG</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Figma</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="project-card-full reveal" data-category="frontend" data-delay="480">
+        <div class="p-thumb p-thumb-grad-1">
+          <div class="p-thumb-grid"></div>
+          <span>🎵</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">Frontend · WebAudio</span>
+          </div>
+          <h3>SpectrumWave Visualizer</h3>
+          <p>Real-time audio visualizer using Web Audio API and WebGL shaders. 15+ visualization modes, BPM detection, and MIDI controller support. 8k GitHub stars.</p>
+          <div class="skill-tags">
+            <span class="tag tag-cyan">WebGL</span>
+            <span class="tag tag-blue">Web Audio</span>
+            <span class="tag tag-purple">GLSL</span>
+            <span class="tag tag-pink">MIDI</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="project-card-full reveal" data-category="ai" data-delay="560">
+        <div class="p-thumb p-thumb-grad-2">
+          <div class="p-thumb-grid"></div>
+          <span>✍️</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">GitHub</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Live Demo</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">AI · Writing Tools</span>
+          </div>
+          <h3>Scribe AI Writing Assistant</h3>
+          <p>AI writing platform with custom fine-tuned models for different content types. Style matching, grammar analysis, SEO optimization, and plagiarism detection built-in.</p>
+          <div class="skill-tags">
+            <span class="tag tag-purple">OpenAI</span>
+            <span class="tag tag-blue">Next.js</span>
+            <span class="tag tag-cyan">FastAPI</span>
+            <span class="tag tag-pink">Vercel AI</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Source</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Live</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="project-card-full reveal" data-category="design" data-delay="640">
+        <div class="p-thumb p-thumb-grad-3">
+          <div class="p-thumb-grid"></div>
+          <span>📱</span>
+          <div class="p-overlay">
+            <a href="#" class="btn btn-secondary" style="padding:9px 18px;font-size:.72rem">Figma</a>
+            <a href="#" class="btn btn-primary" style="padding:9px 18px;font-size:.72rem">Case Study</a>
+          </div>
+        </div>
+        <div class="p-body">
+          <div class="p-top">
+            <span class="p-cat">Design · Mobile App</span>
+          </div>
+          <h3>PulseHealth — App UX</h3>
+          <p>End-to-end UX design for health monitoring app. 60+ Figma screens, user research with 120 participants, A/B testing, and a 94% user satisfaction score post-launch.</p>
+          <div class="skill-tags">
+            <span class="tag tag-cyan">Figma</span>
+            <span class="tag tag-blue">Prototyping</span>
+            <span class="tag tag-purple">Research</span>
+            <span class="tag tag-pink">A/B Testing</span>
+          </div>
+          <div class="p-links">
+            <a href="#" class="btn btn-secondary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Figma</a>
+            <a href="#" class="btn btn-primary" style="padding:8px 16px;font-size:.72rem;flex:1;justify-content:center">Case Study</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-glow"></div>
+    <span class="section-tag reveal">Open Source</span>
+    <h2 class="reveal" data-delay="100">Want to Collaborate?</h2>
+    <p class="reveal" data-delay="200">I'm always looking for interesting projects to work on. Got an idea? Let's build it together.</p>
+    <div class="cta-buttons reveal" data-delay="300">
+      <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      <a href="https://github.com" target="_blank" class="btn btn-secondary">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        GitHub Profile
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.2rem">NOVA</div>
+        <p>Building the future at the intersection of beautiful design and intelligent engineering.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">AI / ML</a></li>
+          <li><a href="#">Fullstack</a></li>
+          <li><a href="#">Frontend</a></li>
+          <li><a href="#">Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://github.com" target="_blank">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+          <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+          <li><a href="contact.html">Email Me</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Alex Nova · Crafted with 💙 · All rights reserved</p>
+    </div>
+  </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
